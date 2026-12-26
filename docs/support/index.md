@@ -31,7 +31,8 @@ Everything, in the one download:
 - Six themes: **New Year Gold**, **Birthday**, **Rainbow**, **Pastel**, **Festival** and
   **Monochrome**
 
-The app is in English. On your watch it appears as **Party Pop**.
+The app is available in 32 languages. It follows your watch's language, and you can choose
+another in **Settings → Language**. On your watch it appears as **Party Pop**.
 
 ### Which devices does it need?
 

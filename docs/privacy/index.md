@@ -27,7 +27,7 @@ The app keeps the following in its own storage on your watch. We never receive a
 
 | What Wrist Party Pop stores | Primary storage | Sent automatically to us? |
 | --- | --- | --- |
-| Your settings — Sound, Haptics, Gentle effects, Shake to charge and Open last favor | On your watch | No |
+| Your settings — Sound, Sound style, Language, Haptics, Gentle effects, Shake to charge, Open last favor and Themed background | On your watch | No |
 | Your party choices — the theme and the favors in your Party Mix, in order | On your watch | No |
 | Where you were — the last favor you opened | On your watch | No |
 | Your balloon best score — a single number | On your watch | No |
